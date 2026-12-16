@@ -16,7 +16,7 @@ Building software, exploring technology, and learning how to make applications m
 
 ## About Me
 
-I'm an Informatics student majoring in Cybersecurity Engineering, interested in both software development and application security.
+I'm an Cybersecurity student, interested in both software development and application security.
 
 - 💻 Interested in Software Development and Software Engineering.
 - 🔐 Exploring Cybersecurity, Web Security, and Penetration Testing.
