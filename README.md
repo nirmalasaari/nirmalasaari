@@ -60,5 +60,3 @@ I'm an Informatics student majoring in Cybersecurity Engineering, interested in 
 *Learning, building, and securing one project at a time.*
 
 </div>
-
-![Profile Card](assets/profile.svg)
